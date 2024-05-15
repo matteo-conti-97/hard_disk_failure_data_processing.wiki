@@ -1,4 +1,3 @@
-# Architecture
 ### Data Injection
 Nifi
 ### Data serialization
