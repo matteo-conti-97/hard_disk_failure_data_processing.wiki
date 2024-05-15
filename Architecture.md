@@ -1,12 +1,12 @@
 ### Data Injection
-Nifi
+Nifi (Matteo)
 ### Data serialization
-Parquet
+Parquet 
 ### Data Lake
-HDFS
+HDFS (Matteo)
 ### Progessing engine
-Spark / Spark SQL (Opzionale)
+Spark (Luca) / Spark SQL (Opzionale)
 ### Result 
-MongoDB
+MongoDB (Luca)
 ### Visualization (Opzionale)
 Grafana
